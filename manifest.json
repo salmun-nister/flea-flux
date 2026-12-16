@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "salmun-nister.flea-flux",
+  "name": "Flux",
+  "version": "0.1.0",
+  "author": "salmun-nister",
+  "license": "MIT",
+  "description": "Send selected files and folders to a paired Flux device through fluxd.",
+  "kinds": ["send-target"],
+  "entryPoints": {"run": "bin/flea-flux"},
+  "sendTargets": {
+    "label": "Send with Flux",
+    "glyph": "cloud-upload",
+    "refreshSec": 10
+  },
+  "mark": "mark.svg",
+  "access": ["selection", "network"]
+}

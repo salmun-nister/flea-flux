@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- Flux mark, from bjarneo/flux (MIT), Copyright (c) 2026 Bjarne Oeverli. Flea paints this as a one-color mask. -->
+  <path fill="#000" fill-rule="evenodd" d="M3 3h10v10H3z M5 5v6h6V5z"/>
+  <rect x="7" y="1" width="2" height="14" fill="#000"/>
+</svg>
